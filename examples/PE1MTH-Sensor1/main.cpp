@@ -64,9 +64,12 @@ void setup() {
 
 #ifdef DISPLAY_CLASS
   if (display.begin()) {
+    Serial.println("Display initialized");
     display.startFrame();
     display.print("Please wait...");
     display.endFrame();
+  } else {
+    Serial.println("Display initialization failed");
   }
 #endif
 
